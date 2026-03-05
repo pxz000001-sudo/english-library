@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>English Learning Library</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+header{
+background:#222;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin-right:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+margin-top:20px;
+}
+
+.card{
+background:#fafafa;
+border:1px solid #ddd;
+padding:20px;
+margin-bottom:20px;
+border-radius:6px;
+}
+
+.card a{
+font-size:18px;
+text-decoration:none;
+color:#333;
+}
+
+footer{
+text-align:center;
+padding:20px;
+color:#777;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>📚 English Learning Library</h1>
+<p>My Personal English Knowledge Base</p>
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="grammar.html">Grammar</a>
+<a href="vocab.html">Vocabulary</a>
+<a href="speaking.html">Speaking</a>
+<a href="listening.html">Listening</a>
+
+</nav>
+
+<div class="container">
+
+<h2>Welcome</h2>
+
+<p>
+This is my personal English learning resource library.
+</p>
+
+<div class="card">
+<a href="grammar.html">📘 Grammar Learning</a>
+</div>
+
+<div class="card">
+<a href="vocab.html">📗 Vocabulary</a>
+</div>
+
+<div class="card">
+<a href="speaking.html">🎤 Speaking</a>
+</div>
+
+<div class="card">
+<a href="listening.html">🎧 Listening</a>
+</div>
+
+</div>
+
+<footer>
+
+© English Learning Library
+
+</footer>
+
+</body>
+</html>
